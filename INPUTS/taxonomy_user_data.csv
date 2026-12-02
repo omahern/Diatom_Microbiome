@@ -1,0 +1,1350 @@
+OTU_name,Phylum,Class,Order,Family,Genus,Species
+Otu1,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu2,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu3,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,NA,NA
+Otu4,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Marinomonadaceae,Marinomonas,NA
+Otu5,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,Glaciecola,NA
+Otu6,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade I,Clade Ia,NA
+Otu7,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Vibrionaceae,Vibrio,NA
+Otu8,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Planktomarina,NA
+Otu9,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,HIMB11,NA
+Otu10,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS3a marine group,NA
+Otu11,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu12,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,Neptuniibacter,NA
+Otu13,Verrucomicrobiota,Lentisphaeria,Lentisphaerales,Lentisphaeraceae,Lentisphaera,NA
+Otu14,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,Marinobacterium,NA
+Otu15,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,NA,NA
+Otu16,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudohongiellaceae,Pseudohongiella,NA
+Otu17,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Winogradskyella,NA
+Otu18,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu20,Campylobacterota,Campylobacteria,Campylobacterales,Arcobacteraceae,Arcobacter,NA
+Otu23,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu24,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu26,Actinomycetota,Acidimicrobiia,Actinomarinales,Actinomarinaceae,Candidatus Actinomarina,NA
+Otu27,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu28,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu30,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Methylophilaceae,NA,NA
+Otu31,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Yoonia,NA
+Otu32,Campylobacterota,Campylobacteria,Campylobacterales,Arcobacteraceae,Arcobacter,NA
+Otu33,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,Paraglaciecola,NA
+Otu34,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu35,Cyanobacteriota,Cyanobacteriia,Synechococcales,Cyanobiaceae,Cyanobium PCC-6307,NA
+Otu36,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,SAR86 clade,NA,NA
+Otu38,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Methylophilaceae,OM43 clade,NA
+Otu39,Bacteroidota,Bacteroidia,Cytophagales,Spirosomataceae,Sandaracinomonas,NA
+Otu41,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Fluviicola,NA
+Otu43,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,AEGEAN-169 marine group,NA,NA
+Otu44,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Formosa,NA
+Otu45,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NS10 marine group,NA
+Otu46,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu47,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu48,Verrucomicrobiota,Verrucomicrobiia,NA,NA,NA,NA
+Otu49,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,NA,NA,NA
+Otu50,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,AEGEAN-169 marine group,NA,NA
+Otu51,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Muricauda,NA
+Otu52,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Litorivicinaceae,Litorivicinus,NA
+Otu53,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Pseudoalteromonadaceae,Pseudoalteromonas,NA
+Otu54,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu55,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Dokdonia,NA
+Otu56,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS4 marine group,NA
+Otu57,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu59,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Colwelliaceae,Colwellia,NA
+Otu61,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,SAR116 clade,Candidatus Puniceispirillum,NA
+Otu62,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu63,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,SAR86 clade,NA,NA
+Otu65,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu66,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,SAR116 clade,NA,NA
+Otu67,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu68,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu69,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Enterobacteriaceae,Escherichia-Shigella,NA
+Otu70,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu71,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu72,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade III,NA,NA
+Otu74,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade II,NA,NA
+Otu75,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu76,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Lewinella,NA
+Otu77,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Pseudoalteromonadaceae,Psychrosphaera,NA
+Otu82,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu83,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Roseivirga,NA
+Otu84,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu85,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Thioglobaceae,NA,NA
+Otu86,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Luteibaculum,NA
+Otu87,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,Amphritea,NA
+Otu89,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu90,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu91,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,BD2-7,NA,NA
+Otu92,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Comamonadaceae,Rhodoferax,NA
+Otu95,Balneolota,Balneolia,Balneolales,Balneolaceae,Balneola,NA
+Otu97,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,Marinicella,NA
+Otu98,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Spongiibacteraceae,Spongiibacter,NA
+Otu99,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Crocinitomix,NA
+Otu100,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu101,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,OM60(NOR5) clade,NA
+Otu102,Marinimicrobia (SAR406 clade),NA,NA,NA,NA,NA
+Otu103,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu104,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,Hoeflea,NA
+Otu105,NA,NA,NA,NA,NA,NA
+Otu108,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,NA,NA
+Otu109,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu110,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu113,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu114,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Crocinitomix,NA
+Otu115,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudohongiellaceae,Pseudohongiella,NA
+Otu117,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade III,NA,NA
+Otu119,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,OM60(NOR5) clade,NA
+Otu120,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,Halobacteriovorax,NA
+Otu121,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu123,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Terasakiellaceae,Marivibrio,NA
+Otu124,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Tenacibaculum,NA
+Otu126,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,NA,NA
+Otu127,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,Marinobacterium,NA
+Otu128,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Fluviicola,NA
+Otu129,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu132,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,NA,NA,NA
+Otu133,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Dokdonia,NA
+Otu136,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Nitrosomonadaceae,IS-44,NA
+Otu137,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Amylibacter,NA
+Otu138,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudohongiellaceae,Pseudohongiella,NA
+Otu139,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Oleiphilaceae,Oleiphilus,NA
+Otu141,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Altererythrobacter,NA
+Otu142,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,Luminiphilus,NA
+Otu144,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,KI89A clade,NA,NA
+Otu145,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Gilvibacter,NA
+Otu146,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Gilvibacter,NA
+Otu147,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aquibacter,NA
+Otu148,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu149,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,OM60(NOR5) clade,NA
+Otu152,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,SAR86 clade,NA,NA
+Otu156,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Colwelliaceae,Thalassotalea,NA
+Otu157,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu158,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu159,Pseudomonadota,Gammaproteobacteria,Nitrosococcales,Methylophagaceae,Methylophaga,NA
+Otu160,Pseudomonadota,Alphaproteobacteria,Parvibaculales,Parvibaculaceae,Mf105b01,NA
+Otu163,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu164,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Thioglobaceae,SUP05 cluster,NA
+Otu165,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Fulvivirga,NA
+Otu166,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,SCGC AAA164-E04,NA
+Otu167,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu169,Actinomycetota,Actinobacteria,Mycobacteriales,Corynebacteriaceae,Corynebacterium,NA
+Otu170,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Marivita,NA
+Otu173,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu175,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Flavimaricola,NA
+Otu176,Pseudomonadota,Alphaproteobacteria,Parvibaculales,PS1 clade,NA,NA
+Otu178,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,NA,NA
+Otu179,Pseudomonadota,Alphaproteobacteria,Parvibaculales,Parvibaculaceae,NA,NA
+Otu180,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Colwelliaceae,Colwellia,NA
+Otu181,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Sphingorhabdus,NA
+Otu182,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,Alteromonas,NA
+Otu183,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,EF100-94H03,NA,NA
+Otu184,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu185,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Burkholderiaceae,Polynucleobacter,NA
+Otu186,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,Planctobacterium,NA
+Otu187,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Vibrionaceae,Enterovibrio,NA
+Otu189,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu191,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,SCGC AAA164-E04,NA
+Otu192,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Marinoscillum,NA
+Otu193,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,SAR116 clade,NA,NA
+Otu194,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu195,Actinomycetota,Actinobacteria,Micrococcales,Microbacteriaceae,Candidatus Aquiluna,NA
+Otu196,Verrucomicrobiota,Verrucomicrobiia,Opitutales,Puniceicoccaceae,MB11C04 marine group,NA
+Otu197,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Pseudoalteromonadaceae,Psychrosphaera,NA
+Otu199,Planctomycetota,OM190,NA,NA,NA,NA
+Otu200,Pseudomonadota,Alphaproteobacteria,Defluviicoccales,NA,NA,NA
+Otu202,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu203,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Hyphomonas,NA
+Otu205,Pseudomonadota,Gammaproteobacteria,Ectothiorhodospirales,Ectothiorhodospiraceae,NA,NA
+Otu206,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu207,Pseudomonadota,Gammaproteobacteria,Ectothiorhodospirales,Ectothiorhodospiraceae,NA,NA
+Otu208,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,Rubritaleaceae,Roseibacillus,NA
+Otu209,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Fulvivirga,NA
+Otu211,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu213,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Henriciella,NA
+Otu215,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Porticoccaceae,SAR92 clade,NA
+Otu216,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Pikeienuella,NA
+Otu219,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Comamonadaceae,Polaromonas,NA
+Otu220,Thermodesulfobacteriota,Desulfobulbia,Desulfobulbales,Desulfocapsaceae,NA,NA
+Otu221,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Moraxellaceae,Acinetobacter,NA
+Otu222,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu223,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,NA,NA
+Otu224,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Litorimonas,NA
+Otu225,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu226,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,SAR116 clade,NA,NA
+Otu227,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu228,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu229,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Rubripirellula,NA
+Otu230,Actinomycetota,Actinobacteria,PeM15,NA,NA,NA
+Otu232,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Marinobacteraceae,Marinobacter,NA
+Otu234,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,Kordiimonadaceae,Kordiimonas,NA
+Otu235,Actinomycetota,Actinobacteria,Propionibacteriales,Propionibacteriaceae,Cutibacterium,NA
+Otu237,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu238,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Cellvibrionaceae,Eionea,NA
+Otu239,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Phaeocystidibacter,NA
+Otu241,Actinomycetota,Actinobacteria,Mycobacteriales,Corynebacteriaceae,Corynebacterium,NA
+Otu243,Verrucomicrobiota,Lentisphaeria,Lentisphaerales,Lentisphaeraceae,Lentisphaera,NA
+Otu244,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,Marinicella,NA
+Otu245,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Cellvibrionaceae,Umboniibacter,NA
+Otu247,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu248,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu249,Actinomycetota,Acidimicrobiia,Microtrichales,Microtrichaceae,Sva0996 marine group,NA
+Otu252,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu253,Actinomycetota,Acidimicrobiia,Microtrichales,Ilumatobacteraceae,NA,NA
+Otu254,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Parasphingopyxis,NA
+Otu255,Thermoproteota,Nitrososphaeria,Nitrosopumilales,Nitrosopumilaceae,Candidatus Nitrosopumilus,NA
+Otu256,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,NA,NA,NA
+Otu257,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Shimia,NA
+Otu258,Cyanobacteriota,Cyanobacteriia,Synechococcales,Cyanobiaceae,Cyanobium PCC-6307,NA
+Otu260,Pseudomonadota,Alphaproteobacteria,NRL2,NA,NA,NA
+Otu262,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,OM182 clade,NA,NA
+Otu263,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Parasphingorhabdus,NA
+Otu264,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu265,Verrucomicrobiota,Verrucomicrobiia,Opitutales,Puniceicoccaceae,NA,NA
+Otu268,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu270,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu271,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu272,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Fuscovulum,NA
+Otu273,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,OM182 clade,NA,NA
+Otu275,Actinomycetota,Actinobacteria,Frankiales,Sporichthyaceae,NA,NA
+Otu276,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Caulobacteraceae,Brevundimonas,NA
+Otu277,Pseudomonadota,Alphaproteobacteria,NRL2,NA,NA,NA
+Otu279,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu282,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,NA,NA
+Otu283,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudomonadaceae,Pseudomonas,NA
+Otu284,Patescibacteria,Parcubacteria,NA,NA,NA,NA
+Otu285,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Hyunsoonleella,NA
+Otu286,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Stappiaceae,Roseibium,NA
+Otu287,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu288,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS4 marine group,NA
+Otu290,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Hyphomicrobiales Incertae Sedis,NA,NA
+Otu293,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu296,Cyanobacteriota,Cyanobacteriia,Pseudanabaenales,Pseudanabaenaceae,Pseudanabaena PCC-7429,NA
+Otu298,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Algibacter,NA
+Otu299,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,NA,NA,NA
+Otu300,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Sphingorhabdus,NA
+Otu304,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Idiomarinaceae,Idiomarina,NA
+Otu305,Cyanobacteriota,Vampirivibrionia,Obscuribacterales,Obscuribacteraceae,Candidatus Obscuribacter,NA
+Otu306,Pseudomonadota,Gammaproteobacteria,Beggiatoales,Leucotrichaceae,NA,NA
+Otu310,Thermoplasmatota,Thermoplasmata,Marine Group II,NA,NA,NA
+Otu311,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Sphingomonas,NA
+Otu313,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu314,NA,NA,NA,NA,NA,NA
+Otu315,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu316,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Alcanivoracaceae1,Alcanivorax,NA
+Otu320,Pseudomonadota,Gammaproteobacteria,UBA10353 marine group,NA,NA,NA
+Otu321,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu322,Chlamydiota,Chlamydiia,Chlamydiales,NA,NA,NA
+Otu323,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu324,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu325,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,NA,NA,NA
+Otu326,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu327,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,SAR116 clade,NA,NA
+Otu328,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu330,Thermoplasmatota,Thermoplasmata,Marine Group II,NA,NA,NA
+Otu331,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Moraxellaceae,Enhydrobacter,NA
+Otu333,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu335,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu336,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu339,Verrucomicrobiota,Lentisphaeria,Lentisphaerales,Lentisphaeraceae,Lentisphaera,NA
+Otu340,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,NA,NA
+Otu341,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu342,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu343,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Caulobacteraceae,NA,NA
+Otu344,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Oxalobacteraceae,NA,NA
+Otu347,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Porticoccaceae,C1-B045,NA
+Otu350,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Comamonadaceae,Ideonella,NA
+Otu351,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Robiginitalea,NA
+Otu353,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Shewanellaceae,Shewanella,NA
+Otu354,Pseudomonadota,Alphaproteobacteria,Defluviicoccales,NA,NA,NA
+Otu355,Pseudomonadota,Gammaproteobacteria,UBA4486,NA,NA,NA
+Otu356,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu357,Pseudomonadota,Gammaproteobacteria,Immundisolibacterales,Immundisolibacteraceae,NA,NA
+Otu358,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,NA,NA
+Otu361,Pseudomonadota,Alphaproteobacteria,Thalassobaculales,NA,NA,NA
+Otu362,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Saccharospirillaceae,Litoribacillus,NA
+Otu363,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Alcanivoracaceae1,Alcanivorax,NA
+Otu364,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Saccharospirillaceae,Saccharospirillum,NA
+Otu365,Actinomycetota,Actinobacteria,Micrococcales,Microbacteriaceae,ML602J-51,NA
+Otu366,Chlamydiota,Chlamydiia,Chlamydiales,NA,NA,NA
+Otu367,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu368,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Novosphingobium,NA
+Otu369,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,NA,NA,NA
+Otu370,Thermoplasmatota,Thermoplasmata,Marine Group II,NA,NA,NA
+Otu372,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aquimarina,NA
+Otu373,Candidatus Kapabacteria,Kapabacteria,Kapabacteriales,NA,NA,NA
+Otu374,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu376,Verrucomicrobiota,Lentisphaeria,Lentisphaerales,Lentisphaeraceae,Lentisphaera,NA
+Otu377,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu378,Pseudomonadota,Gammaproteobacteria,Granulosicoccales,Granulosicoccaceae,Granulosicoccus,NA
+Otu379,Verrucomicrobiota,Verrucomicrobiia,Opitutales,Puniceicoccaceae,MB11C04 marine group,NA
+Otu381,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,Candidatus Megaira,NA
+Otu382,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,Neptunomonas,NA
+Otu383,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,SAR86 clade,NA,NA
+Otu384,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,NA,NA
+Otu385,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,NA,NA
+Otu387,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Sphingomonas,NA
+Otu388,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Spongiibacteraceae,NA,NA
+Otu390,Dependentiae,Babeliae,Babeliales,Vermiphilaceae,NA,NA
+Otu391,Cyanobacteriota,Cyanobacteriia,Synechococcales,Cyanobiaceae,Synechococcus CC9902,NA
+Otu392,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,Pseudahrensia,NA
+Otu393,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu394,Pseudomonadota,Gammaproteobacteria,BD7-8,NA,NA,NA
+Otu395,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu396,Pseudomonadota,Alphaproteobacteria,Thalassobaculales,Nisaeaceae,OM75 clade,NA
+Otu398,Pseudomonadota,Alphaproteobacteria,AT-s3-44,NA,NA,NA
+Otu400,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu402,Planctomycetota,OM190,NA,NA,NA,NA
+Otu403,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu404,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu405,Pseudomonadota,Gammaproteobacteria,Ga0077536,NA,NA,NA
+Otu406,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Litorivicinaceae,Litorivicinus,NA
+Otu407,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu408,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Terasakiellaceae,Terasakiella,NA
+Otu409,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,Kordiimonadaceae,Kordiimonas,NA
+Otu410,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Marivivens,NA
+Otu414,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu417,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu418,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu419,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Roseivirga,NA
+Otu420,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Shewanellaceae,Psychrobium,NA
+Otu421,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pirellula,NA
+Otu422,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Actibacter,NA
+Otu425,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu426,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Jejudonia,NA
+Otu428,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudohongiellaceae,Pseudohongiella,NA
+Otu431,Margulisbacteria,NA,NA,NA,NA,NA
+Otu432,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Terasakiellaceae,NA,NA
+Otu433,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudomonadaceae,Pseudomonas,NA
+Otu434,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Marinoscillum,NA
+Otu435,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu436,Planctomycetota,Planctomycetes,Planctomycetales,Gimesiaceae,NA,NA
+Otu437,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu438,Bacillota,Bacilli,Bacillales,Bacillaceae,Anoxybacillus,NA
+Otu439,Bacteroidota,Bacteroidia,Flavobacteriales,NS7 marine group,NA,NA
+Otu440,Cyanobacteriota,Cyanobacteriia,Cyanobacteriales,Cyanobacteriaceae,Geitlerinema LD9,NA
+Otu441,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Spongiibacterium,NA
+Otu442,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu444,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu445,Balneolota,Balneolia,Balneolales,Balneolaceae,Balneola,NA
+Otu446,Planctomycetota,Planctomycetes,Planctomycetales,Rubinisphaeraceae,Planctomicrobium,NA
+Otu447,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Hyphomicrobiaceae,Filomicrobium,NA
+Otu448,Pseudomonadota,Gammaproteobacteria,HOC36,NA,NA,NA
+Otu449,Campylobacterota,Campylobacteria,Campylobacterales,Arcobacteraceae,Arcobacter,NA
+Otu452,Actinomycetota,Acidimicrobiia,Actinomarinales,Actinomarinaceae,Candidatus Actinomarina,NA
+Otu453,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu454,Cyanobacteriota,Cyanobacteriia,NA,NA,NA,NA
+Otu455,Patescibacteria,Gracilibacteria,NA,NA,NA,NA
+Otu456,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu458,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pirellula,NA
+Otu459,Chlamydiota,Chlamydiia,Chlamydiales,cvE6,NA,NA
+Otu460,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu461,Deinococcota,Deinococci,Deinococcales,Deinococcaceae,Deinococcus,NA
+Otu462,Dependentiae,Babeliae,Babeliales,Incertae Sedis,UBA12409,NA
+Otu463,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu464,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Stappiaceae,Roseibium,NA
+Otu466,Pseudomonadota,Alphaproteobacteria,Defluviicoccales,NA,NA,NA
+Otu469,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Croceibacter,NA
+Otu470,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Kangiellaceae,Pleionea,NA
+Otu471,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Rhizorhapis,NA
+Otu472,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu473,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu475,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Burkholderiaceae,Ralstonia,NA
+Otu477,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu481,Pseudomonadota,Alphaproteobacteria,Sneathiellales,Sneathiellaceae,Sneathiella,NA
+Otu483,Thermodesulfobacteriota,Desulfuromonadia,Desulfuromonadales,Sva1033,NA,NA
+Otu485,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu488,NA,NA,NA,NA,NA,NA
+Otu490,Thermoplasmatota,Thermoplasmata,Marine Group II,NA,NA,NA
+Otu491,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Marixanthomonas,NA
+Otu492,Pseudomonadota,Gammaproteobacteria,Steroidobacterales,Woeseiaceae,Woeseia,NA
+Otu494,Bacteroidota,Bacteroidia,Chitinophagales,Chitinophagaceae,Terrimonas,NA
+Otu495,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu496,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,NA,NA
+Otu497,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,SH3-11,NA
+Otu499,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Shewanellaceae,Shewanella,NA
+Otu500,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Colwelliaceae,Colwellia,NA
+Otu501,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Pontixanthobacter,NA
+Otu502,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,Rubritaleaceae,Persicirhabdus,NA
+Otu507,Actinomycetota,Acidimicrobiia,Microtrichales,Microtrichaceae,Sva0996 marine group,NA
+Otu513,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu514,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu516,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu519,Actinomycetota,Acidimicrobiia,Microtrichales,Microtrichaceae,Sva0996 marine group,NA
+Otu521,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu524,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Erythrobacter,NA
+Otu527,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu528,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,Parahaliea,NA
+Otu529,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu532,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu534,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,UKL13-1,NA
+Otu538,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS4 marine group,NA
+Otu539,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu540,Bacillota,Clostridia,Peptostreptococcales-Tissierellales,Family XI,Anaerococcus,NA
+Otu541,Myxococcota,Polyangiia,Polyangiales,Sandaracinaceae,NA,NA
+Otu543,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu544,Actinomycetota,Acidimicrobiia,Microtrichales,Ilumatobacteraceae,Ilumatobacter,NA
+Otu546,Pseudomonadota,Gammaproteobacteria,Ectothiorhodospirales,Ectothiorhodospiraceae,NA,NA
+Otu547,Pseudomonadota,Alphaproteobacteria,Acetobacterales,Acetobacteraceae,Roseococcus,NA
+Otu548,Bacillota,Bacilli,Alicyclobacillales,Alicyclobacillaceae,Tumebacillus,NA
+Otu549,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Reichenbachiella,NA
+Otu550,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Portibacter,NA
+Otu552,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Kangiellaceae,Aliikangiella,NA
+Otu554,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Terasakiellaceae,Marivibrio,NA
+Otu555,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu556,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu561,Verrucomicrobiota,Verrucomicrobiia,Opitutales,Puniceicoccaceae,MB11C04 marine group,NA
+Otu562,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade IV,NA,NA
+Otu563,Pseudomonadota,Gammaproteobacteria,Nitrosococcales,Nitrosococcaceae,MSB-1D1,NA
+Otu564,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aureimarina,NA
+Otu565,Verrucomicrobiota,Verrucomicrobiia,Chthoniobacterales,Terrimicrobiaceae,Terrimicrobium,NA
+Otu567,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu568,Pseudomonadota,Gammaproteobacteria,Tenderiales,Tenderiaceae,Candidatus Tenderia,NA
+Otu569,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu570,Pseudomonadota,Gammaproteobacteria,B2M28,NA,NA,NA
+Otu571,Acidobacteriota,Acidobacteriae,PAUC26f,NA,NA,NA
+Otu574,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Pseudoalteromonadaceae,Pseudoalteromonas,NA
+Otu575,Pseudomonadota,Gammaproteobacteria,Rickettsiellales,Rickettsiellaceae,Aquicella,NA
+Otu576,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,NA,NA
+Otu577,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,NA,NA
+Otu579,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Moraxellaceae,Acinetobacter,NA
+Otu580,Fusobacteriota,Fusobacteriia,Fusobacteriales,Fusobacteriaceae,Propionigenium,NA
+Otu581,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Cellulophaga,NA
+Otu582,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,Temperatibacteraceae,Temperatibacter,NA
+Otu584,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Flavobacterium,NA
+Otu585,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu586,Pseudomonadota,Gammaproteobacteria,Ga0077536,NA,NA,NA
+Otu587,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu589,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu590,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu591,Pseudomonadota,Gammaproteobacteria,UBA10353 marine group,NA,NA,NA
+Otu592,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Colwelliaceae,Thalassotalea,NA
+Otu593,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu594,Pseudomonadota,Gammaproteobacteria,Nitrosococcales,Methylophagaceae,NA,NA
+Otu595,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Saccharospirillaceae,Bacterioplanoides,NA
+Otu596,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Hyphomicrobiales Incertae Sedis,Phreatobacter,NA
+Otu597,NA,NA,NA,NA,NA,NA
+Otu598,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu600,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu602,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,OM27 clade,NA
+Otu608,Pseudomonadota,Alphaproteobacteria,Parvibaculales,PS1 clade,NA,NA
+Otu609,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu610,Campylobacterota,Campylobacteria,Campylobacterales,Arcobacteraceae,Arcobacter,NA
+Otu612,Balneolota,Balneolia,Balneolales,Balneolaceae,B2706-C7,NA
+Otu613,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aquimarina,NA
+Otu614,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Oceanicaulis,NA
+Otu615,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Algibacter,NA
+Otu616,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,SAR116 clade,NA,NA
+Otu617,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu618,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Eudoraea,NA
+Otu619,Planctomycetota,NA,NA,NA,NA,NA
+Otu620,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu622,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Crocinitomix,NA
+Otu623,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu624,NA,NA,NA,NA,NA,NA
+Otu625,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade IV,NA,NA
+Otu626,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu627,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu630,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu631,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu632,Pseudomonadota,Gammaproteobacteria,Nitrosococcales,Nitrosococcaceae,NA,NA
+Otu633,Pseudomonadota,Gammaproteobacteria,Nitrosococcales,Nitrosococcaceae,NA,NA
+Otu636,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade IV,NA,NA
+Otu637,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Gramella,NA
+Otu641,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,Marinicella,NA
+Otu643,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu644,Pseudomonadota,Gammaproteobacteria,Milano-WF1B-44,NA,NA,NA
+Otu649,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Colwelliaceae,Thalassotalea,NA
+Otu650,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Xanthobacteraceae,Bradyrhizobium,NA
+Otu651,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu652,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bremerella,NA
+Otu655,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu656,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu658,SAR324 clade(Marine group B),Incertae Sedis,Incertae Sedis,Incertae Sedis,Candidatus Nitrosoarchaeum,NA
+Otu659,Bacteroidota,Bacteroidia,Cytophagales,Flammeovirgaceae,Flammeovirga,NA
+Otu660,Actinomycetota,Acidimicrobiia,Microtrichales,NA,NA,NA
+Otu662,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu664,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,NA,NA
+Otu665,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu666,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Fulvivirga,NA
+Otu667,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu668,Cyanobacteriota,Cyanobacteriia,Cyanobacteriales,Nostocaceae,NA,NA
+Otu669,Pseudomonadota,Alphaproteobacteria,Parvibaculales,OCS116 clade,NA,NA
+Otu670,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Kordia,NA
+Otu671,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu672,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu673,Thermodesulfobacteriota,Desulfobulbia,Desulfobulbales,Desulfocapsaceae,NA,NA
+Otu674,Pseudomonadota,Alphaproteobacteria,Micavibrionales,NA,NA,NA
+Otu678,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,KI89A clade,NA,NA
+Otu679,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu680,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu681,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Oceanospirillaceae,Oceanospirillum,NA
+Otu682,Balneolota,Balneolia,Balneolales,Balneolaceae,Gracilimonas,NA
+Otu683,Pseudomonadota,Gammaproteobacteria,Ga0077536,NA,NA,NA
+Otu685,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu687,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Pseudoalteromonadaceae,Pseudoalteromonas,NA
+Otu688,Planctomycetota,NA,NA,NA,NA,NA
+Otu690,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS4 marine group,NA
+Otu692,NA,NA,NA,NA,NA,NA
+Otu693,Planctomycetota,Planctomycetes,Planctomycetales,Gimesiaceae,NA,NA
+Otu694,Pseudomonadota,Alphaproteobacteria,Kiloniellales,Kiloniellaceae,Kiloniella,NA
+Otu695,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu696,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu697,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu698,Bacillota,Negativicutes,Veillonellales-Selenomonadales,Veillonellaceae,Dialister,NA
+Otu701,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Flavobacterium,NA
+Otu702,Bacteroidota,Bacteroidia,Flavobacteriales,NS7 marine group,NA,NA
+Otu704,Myxococcota,Myxococcia,Myxococcales,Myxococcaceae,P3OB-42,NA
+Otu705,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,SAR116 clade,NA,NA
+Otu706,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Psychromonadaceae,Agarivorans,NA
+Otu707,Pseudomonadota,Gammaproteobacteria,Steroidobacterales,Woeseiaceae,Woeseia,NA
+Otu709,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Lutibacter,NA
+Otu710,Bacteroidota,Bacteroidia,Cytophagales,Flammeovirgaceae,NA,NA
+Otu711,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Caulobacteraceae,Brevundimonas,NA
+Otu713,Thermodesulfobacteriota,Desulfobacteria,Desulfobacterales,Desulfosarcinaceae,Sva0081 sediment group,NA
+Otu715,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu718,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Parvularculaceae,Hyphococcus,NA
+Otu719,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu721,Pseudomonadota,Gammaproteobacteria,Ectothiorhodospirales,Ectothiorhodospiraceae,Thiogranum,NA
+Otu723,Bacillota,Bacilli,Lactobacillales,Streptococcaceae,Streptococcus,NA
+Otu724,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,OM182 clade,NA,NA
+Otu725,Dadabacteria,Dadabacteriia,Dadabacteriales,Incertae Sedis,CSP1-2,NA
+Otu727,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pirellula,NA
+Otu728,Gemmatimonadota,BD2-11 terrestrial group,NA,NA,NA,NA
+Otu729,Bacteroidota,Bacteroidia,Cytophagales,Spirosomataceae,NA,NA
+Otu732,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu733,Bacillota,Bacilli,Exiguobacterales,Exiguobacteraceae,Exiguobacterium,NA
+Otu734,Actinomycetota,Thermoleophilia,Gaiellales,NA,NA,NA
+Otu738,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Nitrosomonadaceae,Ellin6067,NA
+Otu739,NA,NA,NA,NA,NA,NA
+Otu740,Marinimicrobia (SAR406 clade),NA,NA,NA,NA,NA
+Otu741,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu743,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu744,Nitrospirota,Nitrospiria,Nitrospirales,Nitrospiraceae,Nitrospira,NA
+Otu745,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu749,Verrucomicrobiota,Lentisphaeria,NA,NA,NA,NA
+Otu750,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu751,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Hyphomicrobiaceae,Filomicrobium,NA
+Otu752,Pseudomonadota,Gammaproteobacteria,Enterobacterales,NA,NA,NA
+Otu753,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bremerella,NA
+Otu754,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu757,Actinomycetota,Acidimicrobiia,Microtrichales,Microtrichaceae,Sva0996 marine group,NA
+Otu758,Rhodothermota,Rhodothermia,Rhodothermales,Rhodothermaceae,NA,NA
+Otu763,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu764,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu768,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Methylophilaceae,NA,NA
+Otu769,Planctomycetota,NA,NA,NA,NA,NA
+Otu770,Chloroflexota,Anaerolineae,Ardenticatenales,NA,NA,NA
+Otu771,Verrucomicrobiota,Lentisphaeria,NA,NA,NA,NA
+Otu775,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu777,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu782,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,Halioglobus,NA
+Otu783,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu784,Myxococcota,Polyangiia,Nannocystales,Nannocystaceae,NA,NA
+Otu785,Balneolota,Balneolia,Balneolales,Balneolaceae,B2706-C7,NA
+Otu786,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu787,Pseudomonadota,Gammaproteobacteria,Piscirickettsiales,Piscirickettsiaceae,Candidatus Endoecteinascidia,NA
+Otu789,Bacteroidota,Bacteroidia,Cytophagales,Microscillaceae,Microscilla,NA
+Otu791,Pseudomonadota,Gammaproteobacteria,Nitrosococcales,Nitrosococcaceae,NA,NA
+Otu792,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu793,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu796,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,SAR86 clade,NA,NA
+Otu797,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Phaeodactylibacter,NA
+Otu801,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu802,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Comamonadaceae,Tepidimonas,NA
+Otu806,Planctomycetota,Planctomycetes,Planctomycetales,Rubinisphaeraceae,Planctomicrobium,NA
+Otu807,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu809,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Fluviicola,NA
+Otu811,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bremerella,NA
+Otu812,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu815,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu820,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu821,Planctomycetota,Pla3 lineage,NA,NA,NA,NA
+Otu822,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Hyphomicrobiales Incertae Sedis,Anderseniella,NA
+Otu823,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,NA,NA
+Otu824,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,NA,NA,NA
+Otu825,Pseudomonadota,Alphaproteobacteria,Micavibrionales,Micavibrionaceae,NA,NA
+Otu827,Pseudomonadota,Gammaproteobacteria,Lysobacterales,Lysobacteraceae,Stenotrophomonas,NA
+Otu828,Actinomycetota,Acidimicrobiia,Actinomarinales,NA,NA,NA
+Otu829,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu830,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Fluviicola,NA
+Otu831,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu832,Pseudomonadota,NA,NA,NA,NA,NA
+Otu836,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudomonadaceae,Pseudomonas,NA
+Otu837,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Maricaulis,NA
+Otu842,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu843,Pseudomonadota,Alphaproteobacteria,Micavibrionales,NA,NA,NA
+Otu848,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu851,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu855,Pseudomonadota,Gammaproteobacteria,Burkholderiales,MWH-UniP1 aquatic group,NA,NA
+Otu856,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu857,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Methyloligellaceae,Methyloceanibacter,NA
+Otu858,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu860,Planctomycetota,Planctomycetes,Planctomycetales,Gimesiaceae,NA,NA
+Otu861,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,Profundimonas,NA
+Otu862,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,NA,NA
+Otu864,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,NA,NA
+Otu865,Thermodesulfobacteriota,Syntrophobacteria,Syntrophobacterales,NA,NA,NA
+Otu866,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Saccharospirillaceae,Litoribrevibacter,NA
+Otu867,Pseudomonadota,Gammaproteobacteria,Beggiatoales,Leucotrichaceae,NA,NA
+Otu868,Chloroflexota,Anaerolineae,Caldilineales,Caldilineaceae,NA,NA
+Otu869,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Terasakiellaceae,Aestuariispira,NA
+Otu870,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu871,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu872,Planctomycetota,Planctomycetes,Planctomycetales,Gimesiaceae,NA,NA
+Otu873,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Pikeienuella,NA
+Otu874,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu875,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Dokdonia,NA
+Otu878,Verrucomicrobiota,Kiritimatiellia,Kiritimatiellales,Kiritimatiellaceae,R76-B128,NA
+Otu879,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu880,NA,NA,NA,NA,NA,NA
+Otu881,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu885,Planctomycetota,Planctomycetes,Planctomycetales,Rubinisphaeraceae,Planctomicrobium,NA
+Otu887,SAR324 clade(Marine group B),Incertae Sedis,Incertae Sedis,Incertae Sedis,Candidatus Nitrosoarchaeum,NA
+Otu889,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu890,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Alcanivoracaceae,Ketobacter,NA
+Otu892,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu893,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu894,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,OM182 clade,NA,NA
+Otu895,Pseudomonadota,Gammaproteobacteria,EPR3968-O8a-Bc78,NA,NA,NA
+Otu896,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,NA,NA
+Otu897,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,NA,NA,NA
+Otu898,Actinomycetota,Actinobacteria,Mycobacteriales,Corynebacteriaceae,Corynebacterium,NA
+Otu900,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu901,Pseudomonadota,Gammaproteobacteria,Salinisphaerales,Nevskiaceae,Oceanococcus,NA
+Otu904,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu906,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu907,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu909,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu915,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu918,Dependentiae,Babeliae,Babeliales,Vermiphilaceae,NA,NA
+Otu919,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu920,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu923,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu925,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,SCGC AAA164-E04,NA
+Otu926,Verrucomicrobiota,Verrucomicrobiia,NA,NA,NA,NA
+Otu927,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Midichloriaceae,Candidatus Jidaibacter,NA
+Otu931,Verrucomicrobiota,Omnitrophia,Omnitrophales,koll11,NA,NA
+Otu934,NA,NA,NA,NA,NA,NA
+Otu936,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Comamonadaceae,Hydrogenophaga,NA
+Otu937,Rhodothermota,Rhodothermia,Rhodothermales,Rhodothermaceae,NA,NA
+Otu938,Cyanobacteriota,Cyanobacteriia,Synechococcales,Cyanobiaceae,Cyanobium PCC-6307,NA
+Otu942,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,Agrobacterium,NA
+Otu943,Planctomycetota,Planctomycetes,Planctomycetales,Gimesiaceae,NA,NA
+Otu945,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu946,Bacillota,Clostridia,Peptostreptococcales-Tissierellales,Family XI,Anaerococcus,NA
+Otu948,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu950,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu952,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Beijerinckiaceae,Methylobacterium,NA
+Otu953,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,MBAE14,NA,NA
+Otu954,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Nonlabens,NA
+Otu955,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu956,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Kangiellaceae,Kangiella,NA
+Otu958,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,NA,NA
+Otu959,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Hellea,NA
+Otu962,Thermodesulfobacteriota,Desulfuromonadia,Bradymonadales,NA,NA,NA
+Otu963,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,NA,NA,NA
+Otu964,Pseudomonadota,Alphaproteobacteria,Parvibaculales,PS1 clade,NA,NA
+Otu965,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu967,Calditrichota,Calditrichia,Calditrichales,Calditrichaceae,NA,NA
+Otu970,Pseudomonadota,Gammaproteobacteria,Steroidobacterales,Woeseiaceae,Woeseia,NA
+Otu971,Pseudomonadota,Gammaproteobacteria,Rickettsiellales,Rickettsiellaceae,Aquicella,NA
+Otu972,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu974,NA,NA,NA,NA,NA,NA
+Otu976,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Crocinitomix,NA
+Otu977,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Limibaculum,NA
+Otu979,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Phaeodactylibacter,NA
+Otu981,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Methylophilaceae,Methylotenera,NA
+Otu982,Bacteroidota,Bacteroidia,Chitinophagales,Chitinophagaceae,NA,NA
+Otu984,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu986,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Thioglobaceae,NA,NA
+Otu989,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,OM27 clade,NA
+Otu991,Planctomycetota,NA,NA,NA,NA,NA
+Otu992,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,OM182 clade,NA,NA
+Otu994,Planctomycetota,Planctomycetes,Planctomycetales,NA,NA,NA
+Otu995,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu997,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,Seongchinamella,NA
+Otu998,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu999,Planctomycetota,Planctomycetes,Planctomycetales,Gimesiaceae,NA,NA
+Otu1000,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1002,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1004,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Unknown Family,Alkalimarinus,NA
+Otu1006,Campylobacterota,Campylobacteria,Campylobacterales,Sulfurovaceae,Sulfurovum,NA
+Otu1011,Acidobacteriota,Thermoanaerobaculia,Thermoanaerobaculales,Thermoanaerobaculaceae,Subgroup 10,NA
+Otu1013,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu1014,NA,NA,NA,NA,NA,NA
+Otu1016,Pseudomonadota,Gammaproteobacteria,Ectothiorhodospirales,Thioalkalispiraceae,Thiohalophilus,NA
+Otu1017,Chloroflexota,Anaerolineae,Ardenticatenales,NA,NA,NA
+Otu1018,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1019,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu1020,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pirellula,NA
+Otu1022,Pseudomonadota,Gammaproteobacteria,CHAB-XI-27,NA,NA,NA
+Otu1025,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Hyphobacterium,NA
+Otu1026,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1029,Thermodesulfobacteriota,NA,NA,NA,NA,NA
+Otu1030,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1031,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Gven-F17,NA,NA
+Otu1036,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1038,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Xanthobacteraceae,Rhodopseudomonas,NA
+Otu1039,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1042,Verrucomicrobiota,Kiritimatiellia,WCHB1-41,NA,NA,NA
+Otu1043,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,OM182 clade,NA,NA
+Otu1047,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,NA,NA
+Otu1049,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,NA,NA
+Otu1050,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Winogradskyella,NA
+Otu1053,Pseudomonadota,Gammaproteobacteria,Arenicellales,Arenicellaceae,Arenicella,NA
+Otu1054,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Alcanivoracaceae1,Alcanivorax,NA
+Otu1056,Bacillota,Bacilli,Alicyclobacillales,Alicyclobacillaceae,Tumebacillus,NA
+Otu1059,Dependentiae,Babeliae,Babeliales,Vermiphilaceae,NA,NA
+Otu1060,Ignavibacteriota,Ignavibacteria,Ignavibacteriales,Melioribacteraceae,IheB3-7,NA
+Otu1061,Pseudomonadota,Alphaproteobacteria,Kiloniellales,Kiloniellaceae,NA,NA
+Otu1063,Verrucomicrobiota,Kiritimatiellia,NA,NA,NA,NA
+Otu1067,Pseudomonadota,Alphaproteobacteria,Micavibrionales,Micavibrionaceae,NA,NA
+Otu1068,Bdellovibrionota,Oligoflexia,0319-6G20,NA,NA,NA
+Otu1069,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,Legionella,NA
+Otu1070,Myxococcota,Polyangiia,Haliangiales,Haliangiaceae,NA,NA
+Otu1071,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu1072,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Algibacter,NA
+Otu1074,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,NA,NA,NA
+Otu1077,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1083,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1085,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu1086,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1091,Verrucomicrobiota,Verrucomicrobiia,Opitutales,Puniceicoccaceae,Lentimonas,NA
+Otu1093,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1094,Pseudomonadota,Gammaproteobacteria,UBA10353 marine group,NA,NA,NA
+Otu1096,Chloroflexota,Anaerolineae,Aggregatilineales,A4b,NA,NA
+Otu1098,Fibrobacterota,Fibrobacteria,Fibrobacterales,Fibrobacteraceae,NA,NA
+Otu1099,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1102,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1103,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu1104,Hydrogenedentes,Hydrogenedentia,Hydrogenedentiales,Hydrogenedensaceae,NA,NA
+Otu1105,NA,NA,NA,NA,NA,NA
+Otu1107,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1108,NA,NA,NA,NA,NA,NA
+Otu1109,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1112,Pseudomonadota,Gammaproteobacteria,Lysobacterales,Lysobacteraceae,Silanimonas,NA
+Otu1113,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1114,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Kordia,NA
+Otu1115,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Burkholderiaceae,Burkholderia-Caballeronia-Paraburkholderia,NA
+Otu1116,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu1117,Acidobacteriota,Thermoanaerobaculia,Thermoanaerobaculales,Thermoanaerobaculaceae,Subgroup 10,NA
+Otu1119,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Hyphobacterium,NA
+Otu1120,Bacteroidota,Bacteroidia,Cytophagales,Microscillaceae,NA,NA
+Otu1121,Hydrogenedentes,Hydrogenedentia,Hydrogenedentiales,Hydrogenedensaceae,NA,NA
+Otu1122,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,Rubritaleaceae,Roseibacillus,NA
+Otu1124,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu1125,NA,NA,NA,NA,NA,NA
+Otu1126,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Tenacibaculum,NA
+Otu1127,PAUC34f,NA,NA,NA,NA,NA
+Otu1129,NA,NA,NA,NA,NA,NA
+Otu1135,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Oxalobacteraceae,Janthinobacterium,NA
+Otu1137,NA,NA,NA,NA,NA,NA
+Otu1138,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,Cohaesibacter,NA
+Otu1139,Gemmatimonadota,BD2-11 terrestrial group,NA,NA,NA,NA
+Otu1140,Verrucomicrobiota,Lentisphaeria,Lentisphaerales,Lentisphaeraceae,Lentisphaera,NA
+Otu1141,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1142,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1143,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,NA,NA,NA
+Otu1145,Pseudomonadota,Alphaproteobacteria,Rickettsiales,S25-593,NA,NA
+Otu1148,Acidobacteriota,Subgroup 26,NA,NA,NA,NA
+Otu1153,Chlamydiota,Chlamydiia,Chlamydiales,NA,NA,NA
+Otu1154,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aurantivirga,NA
+Otu1156,Actinomycetota,Thermoleophilia,Solirubrobacterales,67-14,NA,NA
+Otu1157,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1158,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1159,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu1162,Pseudomonadota,Alphaproteobacteria,Acetobacterales,Acetobacteraceae,Roseomonas,NA
+Otu1163,Planctomycetota,Planctomycetes,Planctomycetales,Gimesiaceae,NA,NA
+Otu1166,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1167,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1168,NA,NA,NA,NA,NA,NA
+Otu1170,Chloroflexota,Anaerolineae,Caldilineales,Caldilineaceae,NA,NA
+Otu1175,Thermodesulfobacteriota,Desulfobulbia,Desulfobulbales,Desulfobulbaceae,NA,NA
+Otu1177,Dadabacteria,Dadabacteriia,Dadabacteriales,Incertae Sedis,CSP1-2,NA
+Otu1178,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1180,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1182,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu1186,Patescibacteria,Parcubacteria,Candidatus Moranbacteria,NA,NA,NA
+Otu1187,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1188,Pseudomonadota,Alphaproteobacteria,Parvibaculales,PS1 clade,NA,NA
+Otu1191,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1194,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu1195,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu1196,Thermodesulfobacteriota,Desulfobacteria,Desulfobacterales,Desulfosarcinaceae,Sva0081 sediment group,NA
+Otu1197,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1198,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1200,Bacteroidota,Bacteroidia,Cytophagales,Amoebophilaceae,Candidatus Amoebophilus,NA
+Otu1203,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,Magnetospira,NA
+Otu1204,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,AEGEAN-169 marine group,NA,NA
+Otu1208,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Flavobacterium,NA
+Otu1211,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,NA,NA
+Otu1213,Verrucomicrobiota,Verrucomicrobiia,Arctic97B-4 marine group,NA,NA,NA
+Otu1215,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1217,Actinomycetota,Acidimicrobiia,Microtrichales,Microtrichaceae,NA,NA
+Otu1219,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,NA,NA
+Otu1220,Pseudomonadota,Alphaproteobacteria,Micavibrionales,NA,NA,NA
+Otu1223,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Ekhidna,NA
+Otu1226,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1227,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu1229,Acidobacteriota,Thermoanaerobaculia,Thermoanaerobaculales,Thermoanaerobaculaceae,Subgroup 10,NA
+Otu1234,NA,NA,NA,NA,NA,NA
+Otu1235,Bacteroidota,Bacteroidia,Cytophagales,Microscillaceae,NA,NA
+Otu1236,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu1237,NA,NA,NA,NA,NA,NA
+Otu1238,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade I,NA,NA
+Otu1241,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu1246,Chloroflexota,Dehalococcoidia,SAR202 clade,NA,NA,NA
+Otu1247,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1252,Planctomycetota,Pla3 lineage,NA,NA,NA,NA
+Otu1253,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu1256,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu1259,Pseudomonadota,Gammaproteobacteria,SZB50,NA,NA,NA
+Otu1261,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu1264,Myxococcota,Polyangiia,Polyangiales,Sandaracinaceae,Sandaracinus,NA
+Otu1266,Planctomycetota,Pla4 lineage,NA,NA,NA,NA
+Otu1267,NA,NA,NA,NA,NA,NA
+Otu1271,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Saonia,NA
+Otu1272,Pseudomonadota,Gammaproteobacteria,Piscirickettsiales,Piscirickettsiaceae,Candidatus Endoecteinascidia,NA
+Otu1273,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,NA
+Otu1274,Pseudomonadota,Alphaproteobacteria,Micavibrionales,Micavibrionaceae,NA,NA
+Otu1276,Pseudomonadota,Alphaproteobacteria,Micavibrionales,Micavibrionaceae,NA,NA
+Otu1277,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu1278,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu1279,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pirellula,NA
+Otu1284,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1285,NA,NA,NA,NA,NA,NA
+Otu1286,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu1287,Acidobacteriota,Thermoanaerobaculia,Thermoanaerobaculales,Thermoanaerobaculaceae,Subgroup 10,NA
+Otu1288,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Nitrosomonadaceae,Nitrosomonas,NA
+Otu1290,Verrucomicrobiota,Verrucomicrobiia,Opitutales,Puniceicoccaceae,Lentimonas,NA
+Otu1293,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1294,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Hyphomicrobiales Incertae Sedis,Bauldia,NA
+Otu1295,NA,NA,NA,NA,NA,NA
+Otu1297,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu1298,Myxococcota,Polyangiia,Nannocystales,Nannocystaceae,NA,NA
+Otu1299,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Mariniblastus,NA
+Otu1301,Bacillota,Bacilli,Bacillales,NA,NA,NA
+Otu1302,Acidobacteriota,Holophagae,Acanthopleuribacterales,Acanthopleuribacteraceae,Acanthopleuribacter,NA
+Otu1303,Thermodesulfobacteriota,Desulfobacteria,Desulfobacterales,Desulfosarcinaceae,SEEP-SRB1,NA
+Otu1304,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1305,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1308,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1309,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu1311,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1313,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu1314,NA,NA,NA,NA,NA,NA
+Otu1315,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Endozoicomonadaceae,Kistimonas,NA
+Otu1317,Myxococcota,Polyangiia,Polyangiales,Sandaracinaceae,NA,NA
+Otu1318,Pseudomonadota,Gammaproteobacteria,Francisellales,Francisellaceae,Francisella,NA
+Otu1321,Pseudomonadota,Gammaproteobacteria,Rickettsiellales,Rickettsiellaceae,NA,NA
+Otu1327,Chloroflexota,Anaerolineae,Aggregatilineales,A4b,NA,NA
+Otu1328,Actinomycetota,Actinobacteria,PeM15,NA,NA,NA
+Otu1330,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,NA,NA
+Otu1332,Latescibacterota,NA,NA,NA,NA,NA
+Otu1335,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1336,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,NA,NA
+Otu1341,Thermodesulfobacteriota,Desulfobacteria,Desulfobacterales,Desulfosarcinaceae,Desulfosarcina,NA
+Otu1342,Spirochaetota,Leptospirae,Leptospirales,Leptospiraceae,Leptospira,NA
+Otu1346,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Alcaligenaceae,Achromobacter,NA
+Otu1347,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1348,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu1349,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu1350,Thermodesulfobacteriota,Desulfuromonadia,Bradymonadales,NA,NA,NA
+Otu1352,NA,NA,NA,NA,NA,NA
+Otu1353,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu1355,NA,NA,NA,NA,NA,NA
+Otu1357,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Comamonadaceae,NA,NA
+Otu1358,NA,NA,NA,NA,NA,NA
+Otu1359,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Croceibacter,NA
+Otu1363,Planctomycetota,Pla4 lineage,NA,NA,NA,NA
+Otu1364,NA,NA,NA,NA,NA,NA
+Otu1367,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu1371,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Croceitalea,NA
+Otu1372,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1375,Pseudomonadota,Alphaproteobacteria,Kiloniellales,Kiloniellaceae,NA,NA
+Otu1377,Bacillota,Bacilli,Mycoplasmatales,Mycoplasmataceae,Mycoplasma,NA
+Otu1379,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu1380,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1382,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,KI89A clade,NA,NA
+Otu1383,Acidobacteriota,Subgroup 22,NA,NA,NA,NA
+Otu1385,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu1387,Gemmatimonadota,Gemmatimonadia,Gemmatimonadales,Gemmatimonadaceae,Gemmatimonas,NA
+Otu1388,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Cellvibrionaceae,NA,NA
+Otu1389,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Halieaceae,NA,NA
+Otu1390,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1392,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1395,Pseudomonadota,Gammaproteobacteria,Salinisphaerales,Salinisphaeraceae,Salinisphaera,NA
+Otu1398,Pseudomonadota,Alphaproteobacteria,Thalassobaculales,NA,NA,NA
+Otu1399,Pseudomonadota,Gammaproteobacteria,Nitrosococcales,Nitrosococcaceae,Cm1-21,NA
+Otu1401,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,NA,NA,NA
+Otu1402,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,Neptuniibacter,NA
+Otu1406,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1407,Myxococcota,Polyangiia,Polyangiales,BIrii41,NA,NA
+Otu1408,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Flavilitoribacter,NA
+Otu1410,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu1414,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1415,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aurantivirga,NA
+Otu1416,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudohongiellaceae,Pseudohongiella,NA
+Otu1417,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,OM27 clade,NA
+Otu1420,Verrucomicrobiota,Omnitrophia,Omnitrophales,NA,NA,NA
+Otu1425,Dependentiae,Babeliae,Babeliales,NA,NA,NA
+Otu1426,Actinomycetota,Actinobacteria,Micrococcales,Micrococcaceae,Rothia,NA
+Otu1432,NA,NA,NA,NA,NA,NA
+Otu1434,Planctomycetota,Planctomycetes,Planctomycetales,NA,NA,NA
+Otu1435,Pseudomonadota,Gammaproteobacteria,Francisellales,Francisellaceae,NA,NA
+Otu1436,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Wenyingzhuangia,NA
+Otu1437,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu1438,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Pseudoalteromonadaceae,Algicola,NA
+Otu1442,Actinomycetota,Actinobacteria,Micrococcales,Microbacteriaceae,NA,NA
+Otu1443,Pseudomonadota,Gammaproteobacteria,Gammaproteobacteria Incertae Sedis,Unknown Family,NA,NA
+Otu1444,NB1-j,NA,NA,NA,NA,NA
+Otu1445,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1446,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu1447,Pseudomonadota,Gammaproteobacteria,HOC36,NA,NA,NA
+Otu1449,NA,NA,NA,NA,NA,NA
+Otu1450,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Crocinitomix,NA
+Otu1451,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,NA,NA
+Otu1452,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1453,NA,NA,NA,NA,NA,NA
+Otu1455,Pseudomonadota,Gammaproteobacteria,Thiohalorhabdales,Thiohalorhabdaceae,NA,NA
+Otu1457,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Marinobacteraceae,Marinobacter,NA
+Otu1458,Actinomycetota,Acidimicrobiia,Actinomarinales,NA,NA,NA
+Otu1461,Calditrichota,Calditrichia,Calditrichales,Calditrichaceae,Calorithrix,NA
+Otu1463,Bacteroidota,Bacteroidia,Sphingobacteriales,Sphingobacteriaceae,NA,NA
+Otu1466,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,Kordiimonadaceae,Kordiimonas,NA
+Otu1467,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1468,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1469,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,Temperatibacteraceae,Temperatibacter,NA
+Otu1470,Pseudomonadota,NA,NA,NA,NA,NA
+Otu1475,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,Magnetospira,NA
+Otu1476,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1477,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,EF100-94H03,NA,NA
+Otu1478,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Beijerinckiaceae,Bosea,NA
+Otu1480,Patescibacteria,Gracilibacteria,Candidatus Peregrinibacteria,NA,NA,NA
+Otu1482,Bacteroidota,Bacteroidia,Chitinophagales,Chitinophagaceae,NA,NA
+Otu1483,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu1484,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu1486,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu1490,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu1494,Actinomycetota,Actinobacteria,Frankiales,Frankiaceae,Jatrophihabitans,NA
+Otu1495,Bacteroidota,Bacteroidia,Cytophagales,Spirosomataceae,Runella,NA
+Otu1497,Rhodothermota,Rhodothermia,Rhodothermales,Rhodothermaceae,NA,NA
+Otu1498,Sumerlaeota,Sumerlaeia,Sumerlaeales,Sumerlaeaceae,Sumerlaea,NA
+Otu1499,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Methylophilaceae,Methylotenera,NA
+Otu1501,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu1507,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1509,Verrucomicrobiota,Kiritimatiellia,Kiritimatiellales,Kiritimatiellaceae,R76-B128,NA
+Otu1510,Planctomycetota,NA,NA,NA,NA,NA
+Otu1512,Thermodesulfobacteriota,Desulfobacteria,Desulfobacterales,Desulfosarcinaceae,SEEP-SRB1,NA
+Otu1513,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1515,Nitrospinota,Nitrospinia,Nitrospinales,Nitrospinaceae,LS-NOB,NA
+Otu1517,Actinomycetota,Actinobacteria,NA,NA,NA,NA
+Otu1518,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1521,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bremerella,NA
+Otu1522,Pseudomonadota,Gammaproteobacteria,Beggiatoales,Leucotrichaceae,Leucothrix,NA
+Otu1523,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Terasakiellaceae,Marivibrio,NA
+Otu1524,NA,NA,NA,NA,NA,NA
+Otu1526,Planctomycetota,Planctomycetes,Planctomycetales,NA,NA,NA
+Otu1527,NA,NA,NA,NA,NA,NA
+Otu1528,Thermodesulfobacteriota,Desulfovibrionia,Desulfovibrionales,Desulfovibrionaceae,Halodesulfovibrio,NA
+Otu1533,Chloroflexota,Anaerolineae,Aggregatilineales,A4b,NA,NA
+Otu1534,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,NA,NA
+Otu1535,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu1537,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1539,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,SM1A02,NA
+Otu1542,NA,NA,NA,NA,NA,NA
+Otu1544,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,SM1A02,NA
+Otu1545,NA,NA,NA,NA,NA,NA
+Otu1547,NA,NA,NA,NA,NA,NA
+Otu1548,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1551,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1552,Bacteroidota,Bacteroidia,Bacteroidales,Bacteroidetes BD2-2,NA,NA
+Otu1558,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1559,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,Legionella,NA
+Otu1560,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1562,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu1564,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1565,Acidobacteriota,Thermoanaerobaculia,Thermoanaerobaculales,Thermoanaerobaculaceae,Subgroup 10,NA
+Otu1566,Pseudomonadota,Alphaproteobacteria,Kiloniellales,Kiloniellaceae,Limibacillus,NA
+Otu1567,Planctomycetota,NA,NA,NA,NA,NA
+Otu1569,Pseudomonadota,Gammaproteobacteria,Arenicellales,Arenicellaceae,NA,NA
+Otu1573,Acidobacteriota,Subgroup 22,NA,NA,NA,NA
+Otu1577,Planctomycetota,Planctomycetes,Gemmatales,Gemmataceae,NA,NA
+Otu1578,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,SM1A02,NA
+Otu1579,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1581,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu1582,Bacillota,Bacilli,Lactobacillales,Enterococcaceae,Enterococcus,NA
+Otu1583,Chloroflexota,Anaerolineae,Caldilineales,Caldilineaceae,NA,NA
+Otu1587,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu1588,Margulisbacteria,NA,NA,NA,NA,NA
+Otu1589,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Lutimonas,NA
+Otu1592,Chloroflexota,NA,NA,NA,NA,NA
+Otu1593,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1597,Chloroflexota,Anaerolineae,Aggregatilineales,A4b,NA,NA
+Otu1599,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1602,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1603,NA,NA,NA,NA,NA,NA
+Otu1604,NA,NA,NA,NA,NA,NA
+Otu1605,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu1606,Nanoarchaeota,Nanoarchaeia,Woesearchaeales,NA,NA,NA
+Otu1609,Myxococcota,Myxococcia,Myxococcales,Myxococcaceae,P3OB-42,NA
+Otu1610,Pseudomonadota,Gammaproteobacteria,Salinisphaerales,Nevskiaceae,Hydrocarboniphaga,NA
+Otu1611,Chlamydiota,Chlamydiia,Chlamydiales,Simkaniaceae,NA,NA
+Otu1612,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1615,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Arenibacter,NA
+Otu1619,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade I,Clade Ia,NA
+Otu1620,Bacillota,Bacilli,Izemoplasmatales,Izemoplasmataceae,Izimaplasma,NA
+Otu1621,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1624,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu1625,Nanoarchaeota,Nanoarchaeia,Pacearchaeales,NA,NA,NA
+Otu1626,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu1627,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,NA,NA
+Otu1628,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Lewinella,NA
+Otu1629,Dadabacteria,Dadabacteriia,Dadabacteriales,NA,NA,NA
+Otu1630,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu1634,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Phaeodactylibacter,NA
+Otu1635,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,Mesorhizobium,NA
+Otu1636,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Nitrosomonadaceae,NA,NA
+Otu1638,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1639,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Pseudohongiellaceae,Pseudohongiella,NA
+Otu1643,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1646,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1647,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1649,Pseudomonadota,Gammaproteobacteria,EV818SWSAP88,NA,NA,NA
+Otu1650,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1651,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Porticoccaceae,C1-B045,NA
+Otu1652,Hydrogenedentes,Hydrogenedentia,Hydrogenedentiales,Hydrogenedensaceae,NA,NA
+Otu1653,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,NA,NA
+Otu1655,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,Glaciecola,NA
+Otu1657,Planctomycetota,vadinHA49,NA,NA,NA,NA
+Otu1658,Acidobacteriota,Subgroup 26,NA,NA,NA,NA
+Otu1660,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1662,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aurantivirga,NA
+Otu1663,Pseudomonadota,Gammaproteobacteria,AT-s2-59,NA,NA,NA
+Otu1664,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pirellula,NA
+Otu1665,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1666,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1667,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,NA,NA
+Otu1669,Gemmatimonadota,PAUC43f marine benthic group,NA,NA,NA,NA
+Otu1671,Patescibacteria,Gracilibacteria,Absconditabacteriales (SR1),NA,NA,NA
+Otu1672,NA,NA,NA,NA,NA,NA
+Otu1673,Bacteroidota,Bacteroidia,Bacteroidales,Marinifilaceae,Marinifilum,NA
+Otu1674,NA,NA,NA,NA,NA,NA
+Otu1675,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1677,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,NA,NA
+Otu1678,Chloroflexota,Anaerolineae,Caldilineales,Caldilineaceae,NA,NA
+Otu1679,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1680,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1681,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1683,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu1685,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu1686,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1687,Thermodesulfobacteriota,Desulfuromonadia,Bradymonadales,NA,NA,NA
+Otu1688,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1689,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1691,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1693,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu1695,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu1696,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Colwelliaceae,Colwellia,NA
+Otu1698,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1699,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1701,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu1702,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Sphingobium,NA
+Otu1705,Pseudomonadota,Alphaproteobacteria,Rickettsiales,SM2D12,NA,NA
+Otu1706,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu1709,Verrucomicrobiota,Lentisphaeria,Victivallales,Arctic95B-14,NA,NA
+Otu1711,Pseudomonadota,Gammaproteobacteria,Burkholderiales,Nitrosomonadaceae,Nitrosomonas,NA
+Otu1712,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1713,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1714,Myxococcota,Polyangiia,Nannocystales,Nannocystaceae,Nannocystis,NA
+Otu1716,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1718,Planctomycetota,Planctomycetes,Planctomycetales,NA,NA,NA
+Otu1719,NA,NA,NA,NA,NA,NA
+Otu1720,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu1721,Chloroflexota,NA,NA,NA,NA,NA
+Otu1722,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1725,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1726,Thermodesulfobacteriota,NA,NA,NA,NA,NA
+Otu1729,Acidobacteriota,Acidobacteriae,Bryobacterales,Bryobacteraceae,Bryobacter,NA
+Otu1731,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1732,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1735,Chloroflexota,Anaerolineae,Aggregatilineales,A4b,NA,NA
+Otu1736,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,SM1A02,NA
+Otu1737,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1738,Chloroflexota,Anaerolineae,Aggregatilineales,A4b,NA,NA
+Otu1739,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,NA,NA
+Otu1740,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Dokdonia,NA
+Otu1741,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu1742,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Nitrincolaceae,NA,NA
+Otu1744,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu1745,Chlamydiota,Chlamydiia,Chlamydiales,NA,NA,NA
+Otu1746,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1749,NA,NA,NA,NA,NA,NA
+Otu1754,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu1756,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1758,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu1759,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,NA,NA
+Otu1761,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,SM1A02,NA
+Otu1762,Bacillota,Clostridia,Peptostreptococcales-Tissierellales,Anaerovoracaceae,NA,NA
+Otu1763,Chloroflexota,Anaerolineae,Ardenticatenales,NA,NA,NA
+Otu1764,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu1765,Thermodesulfobacteriota,Desulfobulbia,Desulfobulbales,Desulfocapsaceae,NA,NA
+Otu1766,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bythopirellula,NA
+Otu1767,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu1773,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu1774,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pir4 lineage,NA
+Otu1775,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,NA,NA,NA
+Otu1777,Bacteroidota,Bacteroidia,Chitinophagales,Chitinophagaceae,NA,NA
+Otu1778,Bacillota,Thermoanaerobacteria,Thermoanaerobacterales,Family III,Thermoanaerobacterium,NA
+Otu1779,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu1781,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bremerella,NA
+Otu1784,Chlamydiota,Chlamydiia,Chlamydiales,NA,NA,NA
+Otu1788,Chloroflexota,Anaerolineae,SJA-15,NA,NA,NA
+Otu1789,Planctomycetota,Phycisphaerae,NA,NA,NA,NA
+Otu1790,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu1791,Thermodesulfobacteriota,NA,NA,NA,NA,NA
+Otu1794,Bacillota,Clostridia,Peptostreptococcales-Tissierellales,Fusibacteraceae,Fusibacter,NA
+Otu1800,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Aureispira,NA
+Otu1803,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1806,Pseudomonadota,Gammaproteobacteria,HOC36,NA,NA,NA
+Otu1811,Chloroflexota,Anaerolineae,Aggregatilineales,Aggregatilineaceae,NA,NA
+Otu1814,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bremerella,NA
+Otu1815,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1816,Nanoarchaeota,Nanoarchaeia,Woesearchaeales,Incertae Sedis,SCGC AAA286-E23,NA
+Otu1818,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,Rubritaleaceae,Luteolibacter,NA
+Otu1819,Cyanobacteriota,Vampirivibrionia,Caenarcaniphilales,NA,NA,NA
+Otu1821,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu1822,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Shewanellaceae,Ferrimonas,NA
+Otu1824,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu1825,Thermoplasmatota,Thermoplasmata,Marine Group II,NA,NA,NA
+Otu1826,NA,NA,NA,NA,NA,NA
+Otu1830,Planctomycetota,NA,NA,NA,NA,NA
+Otu1832,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1833,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,SM1A02,NA
+Otu1834,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu1835,Nanoarchaeota,Nanoarchaeia,Pacearchaeales,NA,NA,NA
+Otu1836,NA,NA,NA,NA,NA,NA
+Otu1843,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1844,Margulisbacteria,NA,NA,NA,NA,NA
+Otu1846,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Porticoccaceae,C1-B045,NA
+Otu1848,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu1853,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,OM182 clade,NA,NA
+Otu1854,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Beijerinckiaceae,Chelatococcus,NA
+Otu1856,Pseudomonadota,Alphaproteobacteria,Micavibrionales,NA,NA,NA
+Otu1859,NA,NA,NA,NA,NA,NA
+Otu1860,Bacteroidota,Bacteroidia,Cytophagales,NA,NA,NA
+Otu1864,Patescibacteria,Parcubacteria,Candidatus Kaiserbacteria,NA,NA,NA
+Otu1865,Chlamydiota,Chlamydiia,Chlamydiales,NA,NA,NA
+Otu1867,NA,NA,NA,NA,NA,NA
+Otu1868,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1871,Bacteroidota,Bacteroidia,Chitinophagales,Chitinophagaceae,Nemorincola,NA
+Otu1872,Margulisbacteria,NA,NA,NA,NA,NA
+Otu1873,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu1879,Chloroflexota,Anaerolineae,Ardenticatenales,Ardenticatenaceae,NA,NA
+Otu1880,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Pirellula,NA
+Otu1881,Pseudomonadota,Alphaproteobacteria,Kiloniellales,Kiloniellaceae,NA,NA
+Otu1882,NA,NA,NA,NA,NA,NA
+Otu1885,Dependentiae,Babeliae,Babeliales,NA,NA,NA
+Otu1887,Chloroflexota,Anaerolineae,Anaerolineales,Anaerolineaceae,NA,NA
+Otu1892,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu1894,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,Bremerella,NA
+Otu1895,Bacteroidota,Bacteroidia,Cytophagales,Microscillaceae,Chryseolinea,NA
+Otu1896,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Caulobacteraceae,NA,NA
+Otu1897,Myxococcota,Polyangiia,Polyangiales,Sandaracinaceae,NA,NA
+Otu1900,Planctomycetota,NA,NA,NA,NA,NA
+Otu1901,NA,NA,NA,NA,NA,NA
+Otu1902,Campylobacterota,Campylobacteria,Campylobacterales,Sulfurimonadaceae,Sulfurimonas,NA
+Otu1903,Ignavibacteriota,Ignavibacteria,Ignavibacteriales,Melioribacteraceae,IheB3-7,NA
+Otu1904,Bacteroidota,Bacteroidia,Cytophagales,Amoebophilaceae,NA,NA
+Otu1905,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1910,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1913,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Rhizobiaceae,NA,NA
+Otu1914,Verrucomicrobiota,Kiritimatiellia,WCHB1-41,NA,NA,NA
+Otu1916,Pseudomonadota,Gammaproteobacteria,Chromatiales,Sedimenticolaceae,Sedimenticola,NA
+Otu1918,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,Peredibacter,NA
+Otu1923,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu1926,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu1930,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,NA,NA
+Otu1932,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Shewanellaceae,Shewanella,NA
+Otu1933,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Alcanivoracaceae1,Alcanivorax,NA
+Otu1934,NA,NA,NA,NA,NA,NA
+Otu1935,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1936,Verrucomicrobiota,Lentisphaeria,NA,NA,NA,NA
+Otu1937,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Jannaschia,NA
+Otu1939,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NA,NA
+Otu1944,Verrucomicrobiota,Omnitrophia,Omnitrophales,Omnitrophaceae,Candidatus Omnitrophus,NA
+Otu1945,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu1946,Dependentiae,Babeliae,Babeliales,NA,NA,NA
+Otu1947,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu1950,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Jejudonia,NA
+Otu1955,Spirochaetota,Leptospirae,Leptospirales,Leptospiraceae,NA,NA
+Otu1956,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,Paraglaciecola,NA
+Otu1957,Bacteroidota,Bacteroidia,Cytophagales,Flammeovirgaceae,NA,NA
+Otu1958,Planctomycetota,NA,NA,NA,NA,NA
+Otu1961,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu1962,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,Magnetovibrio,NA
+Otu1963,Planctomycetota,OM190,NA,NA,NA,NA
+Otu1966,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu1967,Bacteroidota,Bacteroidia,Sphingobacteriales,NS11-12 marine group,NA,NA
+Otu1968,Pseudomonadota,Alphaproteobacteria,Micavibrionales,Micavibrionaceae,NA,NA
+Otu1969,Acidobacteriota,Holophagae,Acanthopleuribacterales,Acanthopleuribacteraceae,Acanthopleuribacter,NA
+Otu1974,Patescibacteria,NA,NA,NA,NA,NA
+Otu1975,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Vibrionaceae,NA,NA
+Otu1976,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Beijerinckiaceae,Methylorubrum,NA
+Otu1980,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu1983,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu1984,Pseudomonadota,Alphaproteobacteria,Micavibrionales,Micavibrionaceae,NA,NA
+Otu1986,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu1987,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu1988,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,Rhizorhabdus,NA
+Otu1989,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Porticoccaceae,Porticoccus,NA
+Otu1991,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu1993,Patescibacteria,Gracilibacteria,Absconditabacteriales (SR1),NA,NA,NA
+Otu1999,Pseudomonadota,Alphaproteobacteria,Kordiimonadales,Kordiimonadaceae,Kordiimonas,NA
+Otu2000,Planctomycetota,OM190,NA,NA,NA,NA
+Otu2001,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu2002,Acidobacteriota,Blastocatellia,Blastocatellales,Blastocatellaceae,Blastocatella,NA
+Otu2003,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu2008,Nanoarchaeota,Nanoarchaeia,Woesearchaeales,NA,NA,NA
+Otu2009,NA,NA,NA,NA,NA,NA
+Otu2010,NA,NA,NA,NA,NA,NA
+Otu2014,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,NA,NA
+Otu2018,Chlamydiota,Chlamydiia,Chlamydiales,Simkaniaceae,NA,NA
+Otu2019,Dependentiae,Babeliae,Babeliales,NA,NA,NA
+Otu2023,Patescibacteria,Gracilibacteria,JGI 0000069-P22,NA,NA,NA
+Otu2024,Bacteroidota,Bacteroidia,Flavobacteriales,NA,NA,NA
+Otu2026,NA,NA,NA,NA,NA,NA
+Otu2027,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,NA,NA
+Otu2030,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Magnetospiraceae,NA,NA
+Otu2031,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu2032,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu2034,NA,NA,NA,NA,NA,NA
+Otu2040,Cyanobacteriota,Cyanobacteriia,Chloroplast,NA,NA,NA
+Otu2041,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2042,Dependentiae,Babeliae,Babeliales,NA,NA,NA
+Otu2043,Pseudomonadota,Alphaproteobacteria,Rickettsiales,NA,NA,NA
+Otu2044,Pseudomonadota,Alphaproteobacteria,Hyphomicrobiales,Beijerinckiaceae,FukuN57,NA
+Otu2046,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu2049,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu2050,NA,NA,NA,NA,NA,NA
+Otu2051,Planctomycetota,Planctomycetes,Planctomycetales,NA,NA,NA
+Otu2053,Pseudomonadota,Gammaproteobacteria,EV818SWSAP88,NA,NA,NA
+Otu2054,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu2055,Pseudomonadota,Gammaproteobacteria,Ectothiorhodospirales,Thioalkalispiraceae,Thiohalophilus,NA
+Otu2057,NA,NA,NA,NA,NA,NA
+Otu2058,Verrucomicrobiota,Omnitrophia,Omnitrophales,koll11,NA,NA
+Otu2061,Chlamydiota,Chlamydiia,Chlamydiales,Simkaniaceae,NA,NA
+Otu2062,Planctomycetota,Planctomycetes,Pirellulales,Pirellulaceae,NA,NA
+Otu2063,Pseudomonadota,Alphaproteobacteria,Rhodospirillales,Rhodospirillaceae,NA,NA
+Otu2064,Verrucomicrobiota,Verrucomicrobiia,Chthoniobacterales,Chthoniobacteraceae,Chthoniobacter,NA
+Otu2065,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Pseudofulvibacter,NA
+Otu2066,Bacillota,Bacilli,NA,NA,NA,NA
+Otu2067,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu2070,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,Verrucomicrobiaceae,Prosthecobacter,NA
+Otu2071,Pseudomonadota,Gammaproteobacteria,Rickettsiellales,Rickettsiellaceae,Aquicella,NA
+Otu2072,Cyanobacteriota,Cyanobacteriia,Pseudanabaenales,Pseudanabaenaceae,Pseudanabaena PCC-7403,NA
+Otu2073,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,NA,NA
+Otu2074,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu2075,SAR324 clade(Marine group B),Incertae Sedis,Incertae Sedis,Incertae Sedis,Candidatus Nitrosoarchaeum,NA
+Otu2076,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,Urania-1B-19 marine sediment group,NA
+Otu2077,Pseudomonadota,Gammaproteobacteria,Pseudomonadales,Moraxellaceae,Paraperlucidibaca,NA
+Otu2078,Chlamydiota,Chlamydiia,Chlamydiales,Simkaniaceae,NA,NA
+Otu2082,NB1-j,NA,NA,NA,NA,NA
+Otu2085,Cyanobacteriota,Vampirivibrionia,Caenarcaniphilales,NA,NA,NA
+Otu2086,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,OM27 clade,NA
+Otu2087,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2088,Chloroflexota,Anaerolineae,Anaerolineales,Anaerolineaceae,NA,NA
+Otu2089,Planctomycetota,Planctomycetes,Planctomycetales,Rubinisphaeraceae,Planctomicrobium,NA
+Otu2090,Acidobacteriota,Subgroup 22,NA,NA,NA,NA
+Otu2093,Pseudomonadota,Alphaproteobacteria,Micavibrionales,Micavibrionaceae,NA,NA
+Otu2094,Pseudomonadota,Alphaproteobacteria,Puniceispirillales,EF100-94H03,NA,NA
+Otu2095,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu2096,Planctomycetota,Planctomycetes,Planctomycetales,NA,NA,NA
+Otu2097,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Vicingus,NA
+Otu2099,Myxococcota,Polyangiia,Polyangiales,BIrii41,NA,NA
+Otu2102,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2103,Chloroflexota,Anaerolineae,Aggregatilineales,A4b,NA,NA
+Otu2104,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu2105,Myxococcota,Polyangiia,Nannocystales,Nannocystaceae,NA,NA
+Otu2107,Pseudomonadota,Alphaproteobacteria,Pelagibacterales,Clade I,NA,NA
+Otu2109,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu2110,Acidobacteriota,Holophagae,Acanthopleuribacterales,Acanthopleuribacteraceae,Acanthopleuribacter,NA
+Otu2114,Planctomycetota,Phycisphaerae,MSBL9,4572-13,NA,NA
+Otu2115,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu2116,NA,NA,NA,NA,NA,NA
+Otu2118,Bdellovibrionota,Bacteriovoracia,Bacteriovoracales,Bacteriovoracaceae,NA,NA
+Otu2121,Pseudomonadota,Alphaproteobacteria,Sphingomonadales,Sphingomonadaceae,NA,NA
+Otu2123,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu2124,Chloroflexota,Anaerolineae,Caldilineales,Caldilineaceae,NA,NA
+Otu2125,Myxococcota,Polyangiia,Blfdi19,NA,NA,NA
+Otu2126,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NA,NA
+Otu2127,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,NA,NA
+Otu2130,Planctomycetota,NA,NA,NA,NA,NA
+Otu2132,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,DEV007,NA,NA
+Otu2134,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu2135,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,NA,NA
+Otu2137,Dependentiae,Babeliae,Babeliales,NA,NA,NA
+Otu2141,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Rickettsiaceae,NA,NA
+Otu2145,NA,NA,NA,NA,NA,NA
+Otu2146,Bacteroidota,Bacteroidia,Cytophagales,Amoebophilaceae,NA,NA
+Otu2148,Bacteroidota,Bacteroidia,Chitinophagales,NA,NA,NA
+Otu2149,Chloroflexota,Anaerolineae,Caldilineales,Caldilineaceae,NA,NA
+Otu2152,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu2153,Pseudomonadota,Alphaproteobacteria,NA,NA,NA,NA
+Otu2158,Planctomycetota,OM190,NA,NA,NA,NA
+Otu2160,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2161,Planctomycetota,Phycisphaerae,Phycisphaerales,Phycisphaeraceae,SM1A02,NA
+Otu2162,Thermodesulfobacteriota,Desulfuromonadia,Bradymonadales,NA,NA,NA
+Otu2163,Pseudomonadota,Gammaproteobacteria,Salinisphaerales,Nevskiaceae,Oceanococcus,NA
+Otu2166,Pseudomonadota,Gammaproteobacteria,Legionellales,Legionellaceae,NA,NA
+Otu2168,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,NA,NA
+Otu2172,Bacteroidota,Bacteroidia,Bacteroidales,Prolixibacteraceae,Draconibacterium,NA
+Otu2174,Chloroflexota,Anaerolineae,Caldilineales,Caldilineaceae,NA,NA
+Otu2179,Bacteroidota,Bacteroidia,Bacteroidales,Marinilabiliaceae,Carboxylicivirga,NA
+Otu2184,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aurantivirga,NA
+Otu2185,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,NA,NA
+Otu2187,Verrucomicrobiota,Verrucomicrobiia,Verrucomicrobiales,Rubritaleaceae,Rubritalea,NA
+Otu2188,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Caulobacteraceae,Brevundimonas,NA
+Otu2191,NA,NA,NA,NA,NA,NA
+Otu2192,Planctomycetota,NA,NA,NA,NA,NA
+Otu2193,Balneolota,Balneolia,Balneolales,Balneolaceae,Balneola,NA
+Otu2194,Bacteroidota,Bacteroidia,Cytophagales,Hymenobacteraceae,Hymenobacter,NA
+Otu2195,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aurantivirga,NA
+Otu2196,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2199,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu2201,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu2202,Pseudomonadota,Gammaproteobacteria,HOC36,NA,NA,NA
+Otu2204,Pseudomonadota,Alphaproteobacteria,Defluviicoccales,NA,NA,NA
+Otu2205,Nanoarchaeota,Nanoarchaeia,Pacearchaeales,NA,NA,NA
+Otu2207,Pseudomonadota,Alphaproteobacteria,Holosporales,Holosporaceae,NA,NA
+Otu2208,Actinomycetota,Actinobacteria,Micrococcales,Microbacteriaceae,Aurantimicrobium,NA
+Otu2211,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu2213,NA,NA,NA,NA,NA,NA
+Otu2215,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Robiginitomaculum,NA
+Otu2218,Bdellovibrionota,Oligoflexia,Oligoflexales,Oligoflexaceae,NA,NA
+Otu2219,Chloroflexota,Dehalococcoidia,SAR202 clade,NA,NA,NA
+Otu2223,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Pikeienuella,NA
+Otu2224,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,Rheinheimera,NA
+Otu2225,Bacteroidota,Bacteroidia,Chitinophagales,Chitinophagaceae,Cnuella,NA
+Otu2226,Pseudomonadota,Gammaproteobacteria,Enterobacterales,Alteromonadaceae,NA,NA
+Otu2227,Bdellovibrionota,Bdellovibrionia,Bdellovibrionales,Pseudobdellovibrionaceae,NA,NA
+Otu2228,Verrucomicrobiota,Verrucomicrobiia,Pedosphaerales,Pedosphaeraceae,SCGC AAA164-E04,NA
+Otu2231,Pseudomonadota,Gammaproteobacteria,Lysobacterales,Lysobacteraceae,Arenimonas,NA
+Otu2235,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Midichloriaceae,NA,NA
+Otu2239,Chlamydiota,Chlamydiia,Chlamydiales,Simkaniaceae,Candidatus Fritschea,NA
+Otu2240,Bacteroidota,Bacteroidia,NA,NA,NA,NA
+Otu2243,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,Portibacter,NA
+Otu2244,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2245,Pseudomonadota,Gammaproteobacteria,Coxiellales,Coxiellaceae,Coxiella,NA
+Otu2246,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,Roseicyclus,NA
+Otu2247,Verrucomicrobiota,Verrucomicrobiia,NA,NA,NA,NA
+Otu2248,Pseudomonadota,Alphaproteobacteria,Caulobacterales,Hyphomonadaceae,Litorimonas,NA
+Otu2249,Pseudomonadota,Gammaproteobacteria,JTB23,NA,NA,NA
+Otu2250,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Mesohalobacter,NA
+Otu2252,Pseudomonadota,Alphaproteobacteria,Rhodobacterales,Paracoccaceae,NA,NA
+Otu2253,Bacillota,Bacilli,Staphylococcales,Staphylococcaceae,Staphylococcus,NA
+Otu2254,Planctomycetota,BD7-11,NA,NA,NA,NA
+Otu2255,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2256,Pseudomonadota,Gammaproteobacteria,NA,NA,NA,NA
+Otu2258,Nanoarchaeota,Nanoarchaeia,Woesearchaeales,NA,NA,NA
+Otu2259,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Marivirga,NA
+Otu2261,Pseudomonadota,Alphaproteobacteria,Rickettsiales,Mitochondria,NA,NA
+Otu2264,Nanoarchaeota,Nanoarchaeia,Pacearchaeales,Incertae Sedis,SCGC AAA011-D5,NA

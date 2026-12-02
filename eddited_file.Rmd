@@ -1097,6 +1097,8 @@ dim(x)
 gloor_tab=x
 OTU = otu_table(x, taxa_are_rows=T)
 taxa<-read.csv(file="/Users/oliviaahern/Documents/PhD/Chapter2/CHP_3/Full_Paper/21Apr20/OTU_Taxa.csv",header=TRUE,row.names=1)
+taxa=read.csv(file="datafiles/OTU_Taxa.csv",header=TRUE,row.names=1)
+
 t<-as.matrix(taxa)
 tax2<-tax_table(t)
 tree=read.tree('datafiles/otus_tree_21apr20.tre')
@@ -2053,7 +2055,9 @@ cowww
 # ribbon plot genus
 
 ```{r}
+library(forcats)
 library(ggalluvial)
+library(MicEco)
 library(ggplot2)
 df_melt
 
@@ -2113,6 +2117,13 @@ tol_muted_15 <- c(
 )
 
 
+tol_muted_15 <- c(
+  "#88CCEE", "#44AA99", "#117733", "#332288",
+  "#DDCC77", "#999933", "#CC6677", "#882255",
+  "#AA4499", "#DDDDDD", "#6699CC",
+  "#E69F00", "#F0E442", "gray50"
+)
+
 all_melt$species <- as.factor(all_melt$species) %>%
   fct_relevel("Other", after = Inf)
 
@@ -2165,8 +2176,8 @@ tol_muted <- c(
 )
 
 a1_figure=ggplot(a1_summed, aes(x = Sample, y = Abundance, alluvium = species, stratum = species, fill = species)) +
-  geom_flow(alpha = 0.7,na.rm=T) +
-  geom_stratum() +
+  geom_flow(alpha = 0.9,na.rm=T) +
+  geom_stratum(width=0.5) +
   theme_minimal(base_size = 12) +
   theme(legend.position = 'none') +
   xlab("A1") +
@@ -2175,8 +2186,8 @@ a1_figure=ggplot(a1_summed, aes(x = Sample, y = Abundance, alluvium = species, s
 a1_figure
 
 a1_figure2=ggplot(a1_summed, aes(x = Sample, y = Abundance, alluvium = species, stratum = species, fill = species)) +
-  geom_flow(alpha = 0.7,na.rm=T) +
-  geom_stratum() +
+  geom_flow(alpha = 0.9,na.rm=T) +
+  geom_stratum(width=0.5) +
   theme_minimal() +
   theme(legend.position = 'bottom') +
   xlab("A1") +
@@ -2206,8 +2217,8 @@ a2_summed <- a2_summed %>%
                                      "Innoculum", "Coculture", "Algal-cell associated"))
 
 a2_figure=ggplot(a2_summed, aes(x = Sample, y = Abundance, alluvium = species, stratum = species, fill = species)) +
-  geom_flow(alpha = 0.7) +
-  geom_stratum() +
+  geom_flow(alpha = 0.9) +
+  geom_stratum(width=0.5) +
   theme_minimal(base_size = 12) +
   theme(legend.position = 'none') +
   xlab("A2") +
@@ -2233,8 +2244,8 @@ b1_summed <- b1_summed %>%
                               "Innoculum", "Coculture", "Algal-cell associated"))
 
 b1_figure=ggplot(b1_summed, aes(x = Sample, y = Abundance, alluvium = species, stratum = species, fill = species)) +
-  geom_flow(alpha = 0.7) +
-  geom_stratum() +
+  geom_flow(alpha = 0.9) +
+  geom_stratum(width=0.5) +
   theme_minimal(base_size = 12) +
   theme(legend.position = 'none') +
   xlab("B1") +
@@ -2262,8 +2273,8 @@ c1_summed <- c1_summed %>%
                               "Innoculum", "Coculture", "Algal-cell associated"))
 
 c1_figure=ggplot(c1_summed, aes(x = Sample, y = Abundance, alluvium = species, stratum = species, fill = species)) +
-  geom_flow(alpha = 0.7) +
-  geom_stratum() +
+  geom_flow(alpha = 0.9) +
+  geom_stratum(width=0.5) +
   theme_minimal(base_size = 12) +
   theme(legend.position = 'none') +
   xlab("C1") +
@@ -2281,6 +2292,75 @@ cowww=cowplot::plot_grid(a1_figure, a2_figure, b1_figure,c1_figure,ncol =4)
   #                 ncol=1)
 
 
+```
+
+```{r}
+
+cowww=cowplot::plot_grid(a1_figure, a2_figure, b1_figure,c1_figure,ncol =4)
+cowww
+```
+
+
+
+#### reducing code for this
+
+```{r}
+library(dplyr)
+library(forcats)
+library(ggplot2)
+library(ggalluvial)
+
+keep_classes <- c("Aestuariibacter", "Aquibacter", "Candidatus Pelagibacter",
+                  "Cellulophaga", "Marinobacterium", "Marinomonas",
+                  "Neptuniibacter", "Other", "Owenweeksia", "Polaribacter",
+                  "Pseudohongiella", "Tenacibaculum", "Vibrio", "Wandonia")
+
+tol_muted_15 <- c(
+  "#88CCEE", "#44AA99", "#117733", "#332288",
+  "#DDCC77", "#999933", "#CC6677", "#882255",
+  "#AA4499", "#DDDDDD", "#6699CC",
+  "#E69F00", "#F0E442", "gray50"
+)
+
+make_flow <- function(g) {
+  sd <- sample_data(cg_filt)
+  keep <- (sd$info %in% "Bact-A_T0") | (sd$strain_26 %in% g)
+  cg_sub <- prune_samples(keep, cg_filt)
+  merged <- merge_samples(cg_sub, group = "definition_26")
+  glom   <- tax_glom(merged, "species")
+  abund  <- transform_sample_counts(glom, function(x) x / sum(x))
+  psmelt(abund) %>%
+    mutate(species = fct_other(species, keep = keep_classes, other_level = "Other")) %>%
+    group_by(Sample, species) %>%
+    summarise(Abundance = sum(Abundance), .groups = "drop") %>%
+    mutate(strain = g)
+}
+
+flow_df <- bind_rows(lapply(c("A1", "A2", "B1", "C1"), make_flow)) %>%
+  mutate(species = fct_relevel(factor(species), "Other", after = Inf),
+         Sample  = factor(Sample,
+                          levels = c("Innoculum", "Coculture", "Algal-cell associated"),
+                          labels = c("Inoculum", "Coculture", "Algal-cell")))
+
+flow_plot <- ggplot(flow_df, aes(x = Sample, y = Abundance, alluvium = species,
+                                 stratum = species, fill = species)) +
+  geom_flow(alpha = 0.7, width = 0.5, na.rm = TRUE, linewidth=0.2, color='black') +
+  geom_stratum(width = 0.5) +
+  facet_wrap(~ strain, nrow = 1) +
+  scale_fill_manual(values = tol_muted_15) +
+  labs(x = NULL, y = "Relative Abundance", fill = "Genus") +
+  theme_minimal(base_size = 14) +
+  theme(
+    legend.position = "none",            # "bottom" for the legend version
+    strip.background = element_rect(fill = "white", color = "#1B2A49", linewidth = 0.8),
+    strip.text = element_text(face = "bold", size = 12, margin = margin(4, 0, 4, 0)),
+    panel.spacing = unit(1.5, "lines"),
+    panel.grid.major.x = element_blank(),
+    panel.grid.minor = element_blank()
+  )
+
+flow_plot
+# ggsave("ribbon_plot_genus.svg", plot = flow_plot, height = 4, width = 16)
 ```
 
 ```{r}
@@ -4192,5 +4272,22 @@ keep_taxa <- taxa_sums(abund) / nsamples(abund) > 0.01
 ps_filtered <- prune_taxa(keep_taxa, abund)
 ps_filtered=ps_prune(abund, min.samples = 0, min.reads = 0, min.abundance = 0.01)
 tax_table(ps_filtered)
+
+```
+
+
+# ekhinda
+
+```{r}
+phyo1_c=transform_sample_counts(phyo1, function(x) (x/sum(x)))
+g1=subset_taxa(phyo1_c, species =="Ekhidna")
+g1
+
+plot_bar(g1)
+
+frame=subset_samples(g1, strain_26=="A2")
+sample_data(g1)$X.OTU.ID
+
+sample_data(g1)$strain_26
 
 ```

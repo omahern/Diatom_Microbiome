@@ -2512,3 +2512,50 @@ adonis2(euc ~ sample_data(sub)$diatom_strain + sample_data(sub)$definition, by='
 
 
 ```
+
+
+# bacto traits 
+
+
+```{r}
+
+cg_filt2=subset_samples(cg_filt, definition =='assemblage' | definition == "inoculum_T5")
+
+cg_filt
+
+
+cg_filter=subset_samples(cg_filt,definition=="microbiome")
+glom=tax_glom(cg_filter, "family")
+
+write.csv(tax_table(glom), 'glomtax.csv')
+write.csv(otu_table(glom), 'glomtaxotu.csv')
+
+abund=transform_sample_counts(glom, function(x) (x/sum(x)))
+plot_bar(abund, fill='family') + theme(legend.position="none")
+
+colors_family=c("Alteromonadales" = "#e1c2aa",
+                "Flavobacteriales" = "#bed8b5", 
+                "Oceanospirillales" = "#a2d5d6",
+                "SAR11" = "#88aee1", 
+                "Vibrionales" = "#b3c4e2", 
+                "NA" = 'gray')
+
+keep_taxa <- taxa_sums(abund) / nsamples(abund) > 0.01
+ps_filtered <- prune_taxa(keep_taxa, abund)
+ps_filtered=ps_prune(abund, min.samples = 0, min.reads = 0, min.abundance = 0.05)
+
+# 3. Melt the filtered data
+df_melt <- psmelt(ps_filtered)
+
+#phy_df <- psmelt(abund)
+p <- ggplot(df_melt, aes(x = Sample, y = Abundance, fill = family)) +
+  theme_classic() +
+  xlab(" ") +
+    facet_grid(~ diatom_strain, space = "free", scales = "free") +
+  geom_bar(stat = "identity") + 
+  scale_fill_manual(values=colors_family) +
+theme(axis.text.x = element_text(angle=90, size=12), legend.position = 'bottom')
+p
+
+
+```
